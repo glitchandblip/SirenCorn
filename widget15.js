@@ -1,0 +1,1 @@
+export default function widget15(){const el=document.createElement('div');el.className='widget';el.innerHTML=`<h2>Widget 15 — Stub</h2>`;return el;}

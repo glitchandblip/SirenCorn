@@ -1,0 +1,9 @@
+{
+  "name": "SIRENCORE PRO FULL",
+  "short_name": "SIRENCORE",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000",
+  "theme_color": "#ff0057",
+  "icons": []
+}
